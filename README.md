@@ -33,7 +33,7 @@ Diles E-Commerce is a state-of-the-art web application that bridges the gap betw
 ### Prerequisites
 - Node.js (v18+)
 - Java 21+ & Maven 
-- MySQL Database
+- PostgreSQL Database
 
 ### Running the Frontend
 1. Clone the repository and install dependencies
